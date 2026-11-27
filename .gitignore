@@ -1,0 +1,12 @@
+# Compiled Java
+*.class
+build/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Files created by the file I/O exercises
+*.log
